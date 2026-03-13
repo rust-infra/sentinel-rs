@@ -1,6 +1,8 @@
 [package]
 name = "sentinel-rs"
 version = "0.1.0"
-edition = "2024"
+edition = "2021"
 
 [dependencies]
+redis = { version = "1.0", features = ["tokio-comp"] }
+tokio = { version = "1", features = ["sync", "macros", "rt-multi-thread"] }
